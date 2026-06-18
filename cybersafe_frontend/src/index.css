@@ -1,0 +1,7 @@
+@import "tailwindcss"; /* 这是 Tailwind v4 的最新引入指令 */
+
+body {
+  background-color: #020617; /* 深邃黑蓝背景 */
+  color: #f8fafc;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
